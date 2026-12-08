@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RightEar/LeftEar (RE/LE): Frequently Asked Questions</title>
+<style>
+  body { font-family: Aptos, "Segoe UI", Helvetica, Arial, sans-serif; max-width: 800px; margin: 40px auto; padding: 0 20px; color: #222; line-height: 1.5; }
+  h1 { font-size: 1.6em; margin-bottom: 1em; }
+  .faq { border-bottom: 1px solid #ddd; padding: 12px 0; }
+  .q { display: flex; align-items: flex-start; gap: 10px; font-weight: 600; }
+  .toggle { flex: none; width: 28px; height: 28px; border: 1px solid #bbb; border-radius: 4px; background: #f6f6f6; cursor: pointer; font-weight: bold; font-size: 15px; transition: transform .2s; }
+  .toggle:hover { background: #e9e9e9; }
+  .toggle[aria-expanded="true"] { transform: rotate(90deg); }
+  .a { margin: 10px 0 4px 38px; }
+</style>
+</head>
+<body>
+<h1>RightEar/LeftEar (RE/LE): Frequently Asked Questions</h1>
+
+<div class="faq"><div class="q"><button class="toggle" aria-expanded="false" aria-controls="a1">&gt;</button><span>1. What expertise does RE/LE bring, and what unfair advantage does RE/LE have over its competitors</span></div>
+<div class="a" id="a1" hidden>We combine deep expertise in acoustics, psychoacoustics, and complex signal processing with decades of experience designing high-quality audio equipment. No other home audio manufacturer matches our depth in psychoacoustics.</div></div>
+
+<div class="faq"><div class="q"><button class="toggle" aria-expanded="false" aria-controls="a2">&gt;</button><span>2. How is your loudspeaker array different from a conventional soundbar with a similar number of amplifiers and speakers?</span></div>
+<div class="a" id="a2" hidden>In a conventional soundbar, the amplifiers and speakers work independently: one amplifier-and-speaker pair produces the left channel, another the right, and so on. As a result, each channel can perform only as well as its single amplifier and speaker allow. An array, by contrast, integrates all of its amplifiers and speakers so they work together, delivering performance far beyond that of a non-integrated system.</div></div>
+
+<div class="faq"><div class="q"><button class="toggle" aria-expanded="false" aria-controls="a3">&gt;</button><span>3. What is the difference between acoustics and psychoacoustics?</span></div>
+<div class="a" id="a3" hidden>In this context, acoustics is the science of how sound waves travel from a soundbar to the listener’s ears. Psychoacoustics is the science of how the brain perceives those sound waves, which reach each ear at slightly different times and levels. The brain detects these small differences and uses them to pinpoint where a sound is coming from.</div></div>
+
+<div class="faq"><div class="q"><button class="toggle" aria-expanded="false" aria-controls="a4">&gt;</button><span>4. How does RE/LE use psychoacoustics to create wall-to-wall surround sound from a small, centrally located soundbar?</span></div>
+<div class="a" id="a4" hidden>We use psychoacoustics to create convincing virtual loudspeakers positioned where the physical speakers of a conventional surround sound system would go. To the listener, these virtual speakers sound real.</div></div>
+
+<div class="faq"><div class="q"><button class="toggle" aria-expanded="false" aria-controls="a5">&gt;</button><span>5. Why do your soundbars sound clearer and more powerful than any other soundbar of similar size?</span></div>
+<div class="a" id="a5" hidden>Our soundbars are loudspeaker arrays that put all of their amplifiers and speakers to work together (see Question 2). A conventional soundbar dedicates one amplifier and one speaker to each channel. In linear terms, 8 amplifiers driving 8 speakers produce 64 times the acoustic power of 1 amplifier driving 1 speaker. That is why our soundbars sound louder and clearer.</div></div>
+
+<div class="faq"><div class="q"><button class="toggle" aria-expanded="false" aria-controls="a6">&gt;</button><span>6. What are the “front end” and “back end” of a home theater audio system?</span></div>
+<div class="a" id="a6" hidden>The “front end” receives the audio signal from the TV, decodes it into individual surround sound channels, and lets the user adjust the volume, mute the sound, change tone settings, and so on. The “back end” amplifies those channels and drives the loudspeakers that produce the sound.</div></div>
+
+<div class="faq"><div class="q"><button class="toggle" aria-expanded="false" aria-controls="a7">&gt;</button><span>7. What does a soundbar manufacturer get by working with RE/LE?</span></div>
+<div class="a" id="a7" hidden>We replace the conventional back end with an integrated, scalable back-end system architecture. At its core is a sophisticated signal processing chip programmed to drive 8 programmable audio power amplifiers and an 8-speaker array. We work with the manufacturer to define its performance requirements, help select the array speakers and design the enclosure, specify amplifiers to drive the speaker array, program our signal processing chip to drive the system, and then supply pre-programmed chips. Once engineering is complete and production begins, the manufacturer buys signal processing chips from us and keeps full control of the rest of its supply chain.</div></div>
+
+<div class="faq"><div class="q"><button class="toggle" aria-expanded="false" aria-controls="a8">&gt;</button><span>8. How can a soundbar manufacturer evaluate the technology before starting a design project with RE/LE?</span></div>
+<div class="a" id="a8" hidden>RE/LE provides a complete reference design for the integrated back end, so manufacturers can evaluate its performance before design work begins.</div></div>
+
+<script>
+  document.querySelectorAll('.toggle').forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      var ans = document.getElementById(btn.getAttribute('aria-controls'));
+      var open = btn.getAttribute('aria-expanded') === 'true';
+      btn.setAttribute('aria-expanded', String(!open));
+      ans.hidden = open;
+    });
+  });
+</script>
+</body>
+</html>
